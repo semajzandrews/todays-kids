@@ -1,0 +1,8 @@
+{
+  "_note": "Local record for orchestrator reconciliation (do NOT hand-merge into .orchestrator/used_images.json; the orchestrator reconciles centrally after all 8 parallel builds finish). Pexels kids-clothing/children-fashion, search pages 16-18. Each ID used once on this site.",
+  "site": "todays-kids",
+  "city": "City of Orange",
+  "category": "kids clothing/retail",
+  "images": [6334341, 6334359, 18493878, 28456648, 16296138, 5856149, 24804753, 34043979, 5217728, 17725667],
+  "videos": []
+}
