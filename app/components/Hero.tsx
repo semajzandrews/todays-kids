@@ -91,8 +91,7 @@ export default function Hero() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={IMG.hero.src} alt={IMG.hero.alt} loading="eager" />
             </div>
-            <figcaption className="flex items-center justify-between pt-2.5 text-[0.66rem] text-[var(--ink-3)]">
-              <span className="eyebrow">Plate I</span>
+            <figcaption className="flex items-center justify-end pt-2.5 text-[0.66rem] text-[var(--ink-3)]">
               <span style={{ fontFamily: "var(--font-display)", fontStyle: "italic" }}>
                 The Sunday wander
               </span>

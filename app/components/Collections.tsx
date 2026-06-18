@@ -79,8 +79,7 @@ export default function Collections() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={s.img.src} alt={s.img.alt} loading="lazy" />
                 </div>
-                <figcaption className="flex items-center justify-between pt-2.5 text-[0.66rem] text-[var(--ink-3)]">
-                  <span className="eyebrow">Plate {romans(i + 2)}</span>
+                <figcaption className="flex items-center justify-end pt-2.5 text-[0.66rem] text-[var(--ink-3)]">
                   <span style={{ fontFamily: "var(--font-display)", fontStyle: "italic" }}>
                     {s.caption}
                   </span>
@@ -123,9 +122,4 @@ export default function Collections() {
       </div>
     </section>
   );
-}
-
-function romans(n: number) {
-  const map: Record<number, string> = { 2: "II", 3: "III", 4: "IV", 5: "V" };
-  return map[n] ?? String(n);
 }
